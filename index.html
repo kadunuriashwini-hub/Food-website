@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Saffron & Sage — a world of flavour, served with heart. Explore global cuisines, signature dishes and book your table.">
+  <title>Saffron & Sage | A World of Flavour</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">A little adventure for your appetite <span>✦</span> Open daily, 11:00 AM – 11:00 PM</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Saffron and Sage home"><span class="brand-mark">S<span>✳</span></span><span>SAFFRON <i>&</i> SAGE<small>FOOD · CULTURE · COMMUNITY</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav id="mainNav">
+      <a href="#home">Home</a><a href="#about">Our story</a><a href="#cuisines">Cuisines</a><a href="#experience">Experience</a><a href="#visit">Visit us</a>
+    </nav>
+    <a class="header-cta" href="#visit">Book a table <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow light">GOOD FOOD. GREAT STORIES.</p>
+        <h1>Take your taste<br>buds <em>places.</em></h1>
+        <p class="hero-copy">A lively table, a world of flavours, and memories made one delicious bite at a time.</p>
+        <div class="hero-actions"><a class="btn btn-gold" href="#cuisines">Explore the menu <span>→</span></a><a class="text-link light-link" href="#about">Discover our story ↗</a></div>
+        <div class="hero-note"><span class="note-line"></span> FRESHLY MADE, ALWAYS FROM THE HEART</div>
+      </div>
+      <div class="hero-stamp"><span>MADE WITH</span><strong>♥</strong><span>AND A PINCH OF MAGIC</span></div>
+    </section>
+
+    <section class="intro section-wrap" id="about">
+      <div class="intro-image">
+        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1000&q=85" alt="Beautifully set restaurant dining table">
+        <div class="image-tag"><strong>Since 2018</strong><span>Gather · Taste · Repeat</span></div>
+      </div>
+      <div class="intro-copy">
+        <p class="eyebrow">A PLACE AT OUR TABLE</p>
+        <h2>More than a meal.<br><em>A feeling.</em></h2>
+        <p class="lead">At Saffron & Sage, we believe the best moments happen around a table.</p>
+        <p>Born from a love of travel and the joy of sharing, our kitchen brings together beloved recipes, bold spices and seasonal ingredients from across the globe. Every plate has a story; every guest becomes part of ours.</p>
+        <div class="signature"><span>With love,</span><strong>The Saffron & Sage family</strong></div>
+        <a class="text-link" href="#experience">What makes us special <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="menu-section" id="cuisines">
+      <div class="section-wrap">
+        <div class="section-heading">
+          <div><p class="eyebrow">A PASSPORT FOR YOUR PALATE</p><h2>Explore our <em>kitchen.</em></h2></div>
+          <p>From familiar favourites to faraway flavours, find a new reason to fall in love with food.</p>
+        </div>
+        <div class="filter-row" role="group" aria-label="Filter menu by cuisine">
+          <button class="filter-btn active" data-filter="all">All dishes</button>
+          <button class="filter-btn" data-filter="indian">Indian</button>
+          <button class="filter-btn" data-filter="italian">Italian</button>
+          <button class="filter-btn" data-filter="asian">Asian</button>
+          <button class="filter-btn" data-filter="mexican">Mexican</button>
+          <button class="filter-btn" data-filter="continental">Continental</button>
+        </div>
+        <div class="menu-tools"><label class="search-box">⌕ <input id="menuSearch" type="search" placeholder="Search dishes or ingredients..." aria-label="Search menu"></label><span id="dishCount">12 delicious picks</span></div>
+        <div class="dish-grid" id="dishGrid">
+          <article class="dish-card" data-cuisine="indian" data-name="paneer tikka masala"><div class="dish-photo"><img src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=700&q=80" alt="Paneer tikka masala"><span class="dish-label">INDIAN</span><button class="add-btn" data-name="Paneer Tikka Masala" data-price="289" aria-label="Add Paneer Tikka Masala">+</button></div><div class="dish-info"><div><h3>Paneer Tikka Masala</h3><p>Smoky paneer · tomato makhani · kasuri methi</p></div><strong>₹289</strong></div></article>
+          <article class="dish-card" data-cuisine="indian" data-name="hyderabadi dum biryani"><div class="dish-photo"><img src="https://images.unsplash.com/photo-1563379091339-03246963d96c?auto=format&fit=crop&w=700&q=80" alt="Fragrant biryani"><span class="dish-label">INDIAN</span><button class="add-btn" data-name="Hyderabadi Dum Biryani" data-price="329" aria-label="Add Hyderabadi Dum Biryani">+</button></div><div class="dish-info"><div><h3>Hyderabadi Dum Biryani</h3><p>Long-grain rice · saffron · fragrant spices</p></div><strong>₹329</strong></div></article>
+          <article class="dish-card" data-cuisine="indian" data-name="butter chicken"><div class="dish-photo"><img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=700&q=80" alt="Butter chicken curry"><span class="dish-label">INDIAN</span><button class="add-btn" data-name="Butter Chicken" data-price="359" aria-label="Add Butter Chicken">+</button></div><div class="dish-info"><div><h3>Butter Chicken</h3><p>Tandoor chicken · silky tomato-butter sauce</p></div><strong>₹359</strong></div></article>
+          <article class="dish-card" data-cuisine="italian" data-name="wild mushroom risotto"><div class="dish-photo"><img src="https://images.unsplash.com/photo-1476124369491-e7addf5db371?auto=format&fit=crop&w=700&q=80" alt="Creamy mushroom risotto"><span class="dish-label">ITALIAN</span><button class="add-btn" data-name="Wild Mushroom Risotto" data-price="389" aria-label="Add Wild Mushroom Risotto">+</button></div><div class="dish-info"><div><h3>Wild Mushroom Risotto</h3><p>Arborio rice · parmesan · fresh thyme</p></div><strong>₹389</strong></div></article>
+          <article class="dish-card" data-cuisine="italian" data-name="margherita pizza"><div class="dish-photo"><img src="https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&fit=crop&w=700&q=80" alt="Margherita pizza"><span class="dish-label">ITALIAN</span><button class="add-btn" data-name="Margherita Pizza" data-price="319" aria-label="Add Margherita Pizza">+</button></div><div class="dish-info"><div><h3>Margherita Pizza</h3><p>Wood-fired crust · basil · mozzarella</p></div><strong>₹319</strong></div></article>
+          <article class="dish-card" data-cuisine="italian" data-name="creamy pesto pasta"><div class="dish-photo"><img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=700&q=80" alt="Pesto pasta"><span class="dish-label">ITALIAN</span><button class="add-btn" data-name="Creamy Pesto Pasta" data-price="349" aria-label="Add Creamy Pesto Pasta">+</button></div><div class="dish-info"><div><h3>Creamy Pesto Pasta</h3><p>Basil pesto · toasted pine nuts · parmesan</p></div><strong>₹349</strong></div></article>
+          <article class="dish-card" data-cuisine="asian" data-name="thai green curry"><div class="dish-photo"><img src="https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?auto=format&fit=crop&w=700&q=80" alt="Thai green curry"><span class="dish-label">ASIAN</span><button class="add-btn" data-name="Thai Green Curry" data-price="339" aria-label="Add Thai Green Curry">+</button></div><div class="dish-info"><div><h3>Thai Green Curry</h3><p>Coconut milk · garden vegetables · jasmine rice</p></div><strong>₹339</strong></div></article>
+          <article class="dish-card" data-cuisine="asian" data-name="chilli garlic noodles"><div class="dish-photo"><img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=700&q=80" alt="Asian noodles"><span class="dish-label">ASIAN</span><button class="add-btn" data-name="Chilli Garlic Noodles" data-price="269" aria-label="Add Chilli Garlic Noodles">+</button></div><div class="dish-info"><div><h3>Chilli Garlic Noodles</h3><p>Wok-tossed noodles · garlic · spring onion</p></div><strong>₹269</strong></div></article>
+          <article class="dish-card" data-cuisine="asian" data-name="crispy sesame tofu"><div class="dish-photo"><img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=700&q=80" alt="Fresh Asian-inspired bowl"><span class="dish-label">ASIAN</span><button class="add-btn" data-name="Crispy Sesame Tofu" data-price="299" aria-label="Add Crispy Sesame Tofu">+</button></div><div class="dish-info"><div><h3>Crispy Sesame Tofu</h3><p>Sesame glaze · greens · pickled cucumber</p></div><strong>₹299</strong></div></article>
+          <article class="dish-card" data-cuisine="mexican" data-name="loaded veggie tacos"><div class="dish-photo"><img src="https://images.unsplash.com/photo-155150	s?auto=format&fit=crop&w=700&q=80" alt="Mexican tacos"><span class="dish-label">MEXICAN</span><button class="add-btn" data-name="Loaded Veggie Tacos" data-price="279" aria-label="Add Loaded Veggie Tacos">+</button></div><div class="dish-info"><div><h3>Loaded Veggie Tacos</h3><p>Charred corn · black beans · avocado crema</p></div><strong>₹279</strong></div></article>
+          <article class="dish-card" data-cuisine="mexican" data-name="chipotle burrito bowl"><div class="dish-photo"><img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=700&q=80" alt="Colourful burrito bowl"><span class="dish-label">MEXICAN</span><button class="add-btn" data-name="Chipotle Burrito Bowl" data-price="319" aria-label="Add Chipotle Burrito Bowl">+</button></div><div class="dish-info"><div><h3>Chipotle Burrito Bowl</h3><p>Brown rice · pico de gallo · smoky chipotle</p></div><strong>₹319</strong></div></article>
+          <article class="dish-card" data-cuisine="continental" data-name="herb grilled chicken"><div class="dish-photo"><img src="https://images.unsplash.com/photo-1532550907401-a500c9a57435?auto=format&fit=crop&w=700&q=80" alt="Grilled chicken with vegetables"><span class="dish-label">CONTINENTAL</span><button class="add-btn" data-name="Herb Grilled Chicken" data-price="429" aria-label="Add Herb Grilled Chicken">+</button></div><div class="dish-info"><div><h3>Herb Grilled Chicken</h3><p>Rosemary jus · seasonal vegetables · mash</p></div><strong>₹429</strong></div></article>
+        </div>
+        <p class="menu-footnote">A note from our kitchen: ingredients and availability may vary by season. Please let our team know about allergies.</p>
+      </div>
+    </section>
+
+    <section class="experience section-wrap" id="experience">
+      <div class="section-heading centered"><div><p class="eyebrow">NOT JUST DINNER. A WHOLE VIBE.</p><h2>Little things. <em>Big memories.</em></h2></div><p>Come for the food. Stay for the moments that make an ordinary day feel special.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card feature-large"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1000&q=85" alt="Warm restaurant ambience"><div><span>01 / THE SETTING</span><h3>Your happy place</h3><p>Cosy corners, warm lighting and room for every kind of gathering.</p></div></article>
+        <article class="feature-card"><img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=800&q=85" alt="Chef preparing food"><div><span>02 / THE CRAFT</span><h3>Made with intention</h3><p>Fresh ingredients, thoughtful recipes and a dash of curiosity.</p></div></article>
+        <article class="feature-card"><img src="https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?auto=format&fit=crop&w=800&q=85" alt="Friends enjoying a meal"><div><span>03 / THE PEOPLE</span><h3>Gather around</h3><p>Birthday dinners, catch-ups or just-because celebrations.</p></div></article>
+      </div>
+    </section>
+
+    <section class="quote-band"><span class="quote-mark">“</span><blockquote>Good food is the ingredient that<br>binds us <em>together.</em></blockquote><span class="quote-credit">— OUR TABLE PHILOSOPHY</span></section>
+
+    <section class="visit section-wrap" id="visit">
+      <div class="visit-copy"><p class="eyebrow">YOUR TABLE IS WAITING</p><h2>Let's make a<br><em>night of it.</em></h2><p>Whether it's a spontaneous lunch or a special celebration, we'd love to have you.</p>
+        <div class="contact-line"><span>⌖</span><div><strong>Find us</strong><p>12 Jubilee Hills Road, Hyderabad, Telangana</p></div></div>
+        <div class="contact-line"><span>◷</span><div><strong>Opening hours</strong><p>Every day · 11:00 AM – 11:00 PM</p></div></div>
+        <div class="contact-line"><span>✆</span><div><strong>Call us</strong><p>+91 98765 43210</p></div></div>
+      </div>
+      <form class="booking-card" id="bookingForm">
+        <p class="eyebrow">SAVE YOUR SEAT</p><h3>Book a table</h3>
+        <div class="form-grid"><label>Your name<input name="name" type="text" placeholder="How should we call you?" required></label><label>Phone number<input name="phone" type="tel" placeholder="+91" pattern="[0-9+() -]{8,}" required></label><label>Date<input name="date" type="date" id="bookingDate" required></label><label>Time<select name="time" required><option value="">Choose a time</option><option>12:00 PM</option><option>1:00 PM</option><option>2:00 PM</option><option>6:00 PM</option><option>7:00 PM</option><option>8:00 PM</option><option>9:00 PM</option></select></label><label class="full">Guests<select name="guests"><option>2 guests</option><option>1 guest</option><option>3 guests</option><option>4 guests</option><option>5 guests</option><option>6+ guests</option></select></label></div>
+        <button class="btn btn-dark full-btn" type="submit">Request a reservation <span>→</span></button><p class="form-note">Demo booking form — your request will be confirmed on screen.</p><p class="form-message" id="formMessage" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer><div class="footer-main"><a class="brand footer-brand" href="#home"><span class="brand-mark">S<span>✳</span></span><span>SAFFRON <i>&</i> SAGE<small>FOOD · CULTURE · COMMUNITY</small></span></a><p>Come hungry. Leave happy.<br>And bring your favourite people.</p><div class="socials"><a href="#visit" aria-label="Instagram">ig</a><a href="#visit" aria-label="Facebook">f</a><a href="#visit" aria-label="Email">✉</a></div></div><div class="footer-bottom"><span>© 2026 Saffron & Sage. Made with ♥.</span><a href="#home">Back to top ↑</a><span>All appetites welcome.</span></div></footer>
+
+  <button class="cart-fab" id="cartButton" aria-label="Open your order basket">🛍 <span id="cartCount">0</span></button>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="cart-backdrop" id="cartBackdrop"></div>
+  <aside class="cart-panel" id="cartPanel" aria-label="Your basket" aria-hidden="true"><div class="cart-head"><div><p class="eyebrow">A LITTLE SOMETHING</p><h3>Your basket</h3></div><button id="closeCart" aria-label="Close basket">×</button></div><div id="cartItems" class="cart-items"><p class="empty-cart">Your basket is waiting for something delicious.</p></div><div class="cart-total"><span>Subtotal</span><strong id="cartTotal">₹0</strong></div><button class="btn btn-dark full-btn" id="checkoutButton">Continue to order <span>→</span></button><p class="form-note">Demo basket only. No payment will be taken.</p></aside>
+  <script src="script.js"></script>
+</body>
+</html>
